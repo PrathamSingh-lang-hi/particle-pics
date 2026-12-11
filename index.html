@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Particle Portrait</title>
+<meta name="claude:search" content="An interactive portrait made of thousands of dots. Upload a photo of someone and it becomes a particle portrait; moving the cursor or finger over it scatters the dots, which drift back into place. Similar to a particle image effect or dust-disperse portrait.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div id="hint">Move your cursor (or finger) across the face. Upload a photo to make your own.</div>
+</div>
+<footer>
+  <label class="btn" style="color:var(--bg)"><input type="file" id="file" accept="image/*">Upload a photo</label>
+  <label>Dot spacing <input type="range" id="gap" min="1.5" max="8" step="0.5" value="2"></label>
+  <label>Scatter radius <input type="range" id="rad" min="40" max="260" value="110"></label>
+  <label>Scatter force <input type="range" id="frc" min="2" max="30" value="12"></label>
+  <button class="alt" id="mode">Colour: photo</button>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
